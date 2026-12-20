@@ -17,5 +17,6 @@ int main() {
     int length,width;
     scanf("%d %d",&length,&width);
     area(length,width);
+    
     return 0;
 }
