@@ -13,6 +13,7 @@ int area(int length, int width){
     printf("The area is: %d units",res);
     return res;
 }
+
 int main() {
     int length,width;
     scanf("%d %d",&length,&width);
